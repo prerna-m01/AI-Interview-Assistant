@@ -4,8 +4,6 @@ from sqlalchemy import func
 
 from src.database.models import InterviewRecord
 
-import json
-
 
 class InterviewRepository:
 
@@ -24,7 +22,7 @@ class InterviewRepository:
             candidate_answer=candidate_answer,
             evaluation=evaluation,
             score=score,
-            weak_topics=json.dumps(weak_topics) if weak_topics else None
+            weak_topics=weak_topics
         )
 
         db.add(record)
