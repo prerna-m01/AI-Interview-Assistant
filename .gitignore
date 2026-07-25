@@ -1,17 +1,47 @@
-
+# Python
 __pycache__/
-*.pyc
+*.py[cod]
 *.pyo
+
+# Virtual Environments
 venv/
 env/
+.venv/
+
+# Environment Variables
 .env
+
+# IDEs
 .vscode/
 .idea/
+
+# Logs
+*.log
+
+# SQLite Database
+*.db
+*.sqlite3
+
+# FAISS / Models
+*.faiss
 *.bin
 *.pt
 *.pth
 *.h5
-*.faiss
 models/
-*.log
+
+# OS Files
 .DS_Store
+
+# Pytest
+.pytest_cache/
+
+# Mypy
+.mypy_cache/
+
+# Ruff
+.ruff_cache/
+
+# Coverage
+.coverage
+htmlcov/
