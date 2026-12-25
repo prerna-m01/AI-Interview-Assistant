@@ -141,9 +141,6 @@ uvicorn app:app --reload
 - **Base URL:** http://127.0.0.1:8000  
 - **Swagger Docs:** http://127.0.0.1:8000/docs  
 
-### Production Deployment
-- **Live Application:** https://ai-interview-assistant-production-0a84.up.railway.app/
-- **Swagger Docs:** https://ai-interview-assistant-production-0a84.up.railway.app/docs
 ---
 
 ## 🔌 API Endpoints
